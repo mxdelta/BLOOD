@@ -2,6 +2,8 @@
 ***************************************
 # BloodHound/SharpHound
 
+     SharpHound.exe -c All --domain fabricorp.ad --ldapusername harry@mssp.ad --ldappassword 'Test@1234!'
+     
       bloodhound-ce-python -c all -ns 10.10.11.5 [-dc freelancer.htb] -d freelancer.htb --zip -u 'mikasaAckerman' -p 'IL0v3ErenY3ager'
       bloodhound-python --dns-tcp -ns 10.10.11.222 -u 'svc_ldap' -p 'lDaP_1n_th3_cle4r!' -d 'authority.htb' -c all (Дампим снаружи домена - нужны креды)
 
