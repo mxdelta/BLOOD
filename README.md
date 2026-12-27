@@ -61,7 +61,15 @@ cd ~/blood_ly4k/BloodHound-linux-x64/ && ./BloodHound --no-sandbox
       [+] You can log in as `admin` with this password: RzdBRZeENuHbEZamLHms0mp2p2aExFAi
       [+] You can get your admin password by running: bloodhound-cli config get default_password
       [+] You can access the BloodHound UI at: http://127.0.0.1:8080/ui/login
-      
+
+	  	./bloodhound-cli up
+
+	Пароль выходит в процессе.
+	admin:Silvercore_21
+	neo4j:bloodhoundcommunityedition
+
+	AD-miner -cf My_Report -u neo4j -p bloodhoundcommunityedition
+	  
        ./bloodhound-cli resetpwd
     **************************************
     
