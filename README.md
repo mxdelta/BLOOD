@@ -62,9 +62,10 @@ cd ~/blood_ly4k/BloodHound-linux-x64/ && ./BloodHound --no-sandbox
       [+] You can get your admin password by running: bloodhound-cli config get default_password
       [+] You can access the BloodHound UI at: http://127.0.0.1:8080/ui/login
 		http://localhost:8080/ui/login
-	  	./bloodhound-cli up
+	  	cd /home/max/BloodHound-CE && ./bloodhound-cli up
 		bloodhound-cli down
 	Пароль выходит в процессе.
+	Te5JfHMYQEFWHNKutapopTG8AqTVtcsQ
 	admin:Silvercore_21
 	neo4j:bloodhoundcommunityedition
 
